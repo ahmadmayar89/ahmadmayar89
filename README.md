@@ -1,77 +1,34 @@
-👋 Hey, I'm Ahmad Rashid
+# Ahmad Rashid
 
-I'm a recent Cyber Security graduate and passionate DevOps Engineer with hands-on experience building automated CI/CD pipelines, containerized applications, and cloud infrastructure. I bridge the gap between development and operations—automating workflows, securing infrastructure, and ensuring scalability.
+**Cybersecurity | Web application security, network defense, and detection engineering**
 
----
+I work in cybersecurity at Comtanix, where I use Cloudflare to protect client websites. My work includes configuring WAF rules, managing DDoS and bot protections, and monitoring security events and traffic. I earned a BS in Cyber Security from GIK Institute in 2026.
 
-🛠️ DevOps & Cloud Stack
+[Connect on LinkedIn](https://www.linkedin.com/in/ahmad-rashid-b76372254/)
 
-**CI/CD & Automation**
-Jenkins | Git | GitHub Actions | Bash | Python
+## Featured repositories
 
-**Containerization & Orchestration**
-Docker | Kubernetes | Helm
+| Project | What you can explore |
+| --- | --- |
+| [Network Traffic Visualization & Forensics Tool](https://github.com/ahmadmayar89/Network-Traffic-Visualization-Forensics-Tool) | A Python tool that classifies IP addresses from packet captures and maps network traffic using GeoIP and KML. |
+| [Sentinel-RAG](https://github.com/ahmadmayar89/sentinel-rag) | An AI security portfolio project documenting defensive controls, threat modeling, and security evaluation for a retrieval-augmented generation system. |
+| [Complete DevOps Pipeline](https://github.com/ahmadmayar89/complete-devops-pipeline) | A Jenkins delivery pipeline with Terraform provisioning, Ansible configuration, container scanning, and Helm deployments to Kubernetes. |
 
-**Infrastructure as Code**
-Terraform | Ansible
+## Security experience
 
-**Cloud Platforms**
-AWS (EC2, S3, VPC, ALB, Auto Scaling)
+- **Comtanix · Cyber Security Expert.** Manage Cloudflare WAF, DDoS mitigation, bot management, DNS, SSL/TLS, and caching. Review security events and traffic analytics to investigate suspicious activity.
+- **ACET Solutions · Cyber Security Trainee Engineer.** Trained in industrial networking and network segmentation, with hands-on exposure to firewalls, DMZs, and VLANs. Studied IDS/IPS, Active Directory, historian servers, and jump servers.
+- **AGRISTREMS · Cyber Security Intern.** Built a SIEM-style monitoring platform that centralized Linux, Windows, and application logs in Elasticsearch, with correlation rules, anomaly detection, and automated alerts.
 
-**Security & Monitoring**
-SIEM | Trivy | Threat Detection | Vulnerability Scanning
+## Selected academic projects
 
-**Programming**
-Python | C++ | SQL | Bash
+- **TrustChain** — Built a permissioned voting prototype with GoQuorum and IBFT, using token-based authentication and controls to prevent duplicate voting.
+- **FlashSale E-commerce Cloud** — Designed an AWS e-commerce architecture with network segmentation, least-privilege access, and multi-region disaster recovery.
+- **APK Threat Detector** — Built a static Android APK analyzer using Python and Androguard, with permission and entropy analysis, a PyQt6 interface, and JSON reports.
 
----
+## Technical skills
 
-### 🚀 Featured Projects
-
-**🔧 End-to-End CI/CD Pipeline**
-Built an automated CI/CD pipeline using Jenkins, Docker, and Kubernetes with end-to-end automation.
-- Automated builds, testing, and deployments
-- Integrated vulnerability scanning (Trivy) and performance testing (k6)
-- Deployed 3-replica applications using Helm on Kubernetes
-- Provisioned infrastructure with Terraform and configured with Ansible
-
-**Tech:** Jenkins | Docker | Kubernetes | Terraform | Ansible | Helm | Trivy | k6 | Git
-
----
-
-**☁️ FlashSale E-Commerce Platform on AWS**
-Architected a highly available e-commerce platform handling 5,000+ transactions/minute with zero downtime.
-- Achieved 99.9% uptime with built-in scalability
-- Reduced infrastructure costs by 98%
-- Implemented blue-green deployment for zero-downtime updates
-- Configured auto-scaling for 5,000+ concurrent users
-
-**Tech:** AWS (EC2, S3, VPC, ALB, Auto Scaling) | Flask | PostgreSQL | Terraform
-
----
-
-**🔗 TRUSTCHAIN - Blockchain Voting System**
-Built a permissioned blockchain voting system with tamper-proof vote immutability.
-- Used Quorum with IBFT consensus for 1,000+ voters
-- Deployed with Docker containers and CI/CD automation
-- Implemented automated security auditing and testing
-
-**Tech:** Quorum | IBFT | Solidity | Docker | Git | CI/CD
-
----
-
-**📊 SIEM-Style Security Monitoring Platform**
-Developed a centralized security monitoring platform during my internship at ARISTREMS (NSTP NUST).
-- Aggregated 100% of Linux, Windows, and application logs into Elasticsearch
-- Deployed real-time correlation rules and anomaly detection
-- Achieved 90% detection of suspicious activities with automated incident response
-
-**Tech:** Elasticsearch | SIEM | Log Aggregation | Threat Detection | Linux | Windows
-
----
-
-
-
----
-
-⚡ **Fun Fact:** I automate things so I don't have to do them twice. Manual deployments? Never heard of her. 🚀
+- **Web security** — Cloudflare WAF, DDoS mitigation, bot management, DNS, SSL/TLS
+- **Network defense and detection** — Wireshark, Elasticsearch, SIEM, MITRE ATT&CK, IDS/IPS, VLANs, DMZs
+- **Cloud and automation** — AWS, Docker, CI/CD, Terraform, Ansible, Kubernetes
+- **Programming and data** — Python, C++, SQL, PostgreSQL
